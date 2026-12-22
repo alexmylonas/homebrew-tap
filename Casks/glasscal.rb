@@ -1,6 +1,6 @@
 cask "glasscal" do
-  version "0.1.0"
-  sha256 "e0e990feac812719af7d80e766d532e19c4febbd76b46223dd410f6790a07186"
+  version "0.1.1"
+  sha256 "863c9b880b450e06e5bd984ac763bbaf655f48b6c20f52960d112b64caefc208"
 
   url "https://github.com/alexmylonas/glass-cal/releases/download/v#{version}/GlassCal-macos-universal.zip"
   name "GlassCal"
